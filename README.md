@@ -1,2 +1,2 @@
-# Attendify-Frontend
+# Attendify
 ILMUCode: Jom Bina Hackathon
